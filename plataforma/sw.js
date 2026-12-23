@@ -9,7 +9,7 @@
  */
 'use strict';
 
-var VERSION = 'jopoi-v12';
+var VERSION = 'jopoi-v13';
 var PRECARGA = [
   'index.html', 'tutorial.html', 'escuela.html', 'jopobot.html', 'documento.html', 'ocr.html', 'convertir.html', 'propuestas.html',
   'ajustes.html', 'acerca.html', 'declaracion.html',
