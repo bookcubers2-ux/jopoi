@@ -91,6 +91,16 @@ JOPÓI fue desarrollada con el apoyo del **YDN Mini Grants Program 2026** de la 
 
 JOPÓI was developed with the support of the **YDN Mini Grants Program 2026** of the **Youth Democracy Network (YDN)**, implemented by the **Permanent Secretariat of the Community of Democracies** with the support of the **U.S. Department of State**. The contents of this repository are the sole responsibility of the project team and do not necessarily reflect the views of the funders.
 
+## Autores y roles
+
+- **Carlos Olivera**: dirección del proyecto y publicación del código en este repositorio.
+- **Karime Ortiz**: codirección del proyecto.
+- **Cristhian Vargas**: dirección técnica y autor del motor braille (`plataforma/js/braille.js`), con la guía para transcribir con regleta.
+
+El historial muestra la cuenta desde la que se subió cada cambio, que no siempre es la de quien lo escribió. Parte del código se desarrolló con asistencia de IA (Claude), como consta en el historial.
+
+**Authors and roles.** Carlos Olivera: project lead, publishes the code in this repository. Karime Ortiz: project co-lead. Cristhian Vargas: technical lead and author of the braille engine (`plataforma/js/braille.js`), including the slate transcription guide. The commit history shows the account that uploaded each change, which is not always the person who wrote it. Parts of the code were developed with AI assistance (Claude), as the history records.
+
 ## Licencia
 
 MIT. Úselo, cámbielo, tradúzcalo. La democracia accesible no tiene dueño.
